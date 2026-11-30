@@ -56,7 +56,7 @@ We have structured the tool to cover every aspect of campaign management.
 
 ### 🔗 Ready to automate your ads?
 
-[![Get Tool](https://img.shields.io/badge/🚀_GET_TOOL-000000?style=for-the-badge&logoColor=white)](https://share.google/EyAkKIX9knX8o6Xor)
+[![Get Tool](https://img.shields.io/badge/🚀_GET_TOOL-000000?style=for-the-badge&logoColor=white)](https://share.google/n5L6WHdl3UyXyGBnL)
 
 </div>
 
@@ -89,7 +89,7 @@ Once the server is running, open the dashboard at `http://localhost:3000`. You c
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FFFC00?style=for-the-badge&logoColor=black)](https://share.google/EyAkKIX9knX8o6Xor)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FFFC00?style=for-the-badge&logoColor=black)](https://share.google/n5L6WHdl3UyXyGBnL)
 
 </div>
 
@@ -152,7 +152,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start automating today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/EyAkKIX9knX8o6Xor)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/n5L6WHdl3UyXyGBnL)
 
 <sub>Crafted with precision and ❤️ by the Snapchat Ads Automation community</sub>
 
